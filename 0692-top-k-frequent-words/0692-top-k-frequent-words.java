@@ -13,7 +13,6 @@ class Solution {
             if(e1.getValue()!=e2.getValue()) return e2.getValue()-e1.getValue();
             return e1.getKey().compareTo(e2.getKey());
         };
-        Collections.sort(l, c);
         List<String> ans = l.stream().sorted(c).map(e-> e.getKey()).limit(k).toList();
         return ans;
     }
