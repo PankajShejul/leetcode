@@ -35,6 +35,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0443-string-compression](https://github.com/PankajShejul/leetcode/tree/master/0443-string-compression) |
 | [0648-replace-words](https://github.com/PankajShejul/leetcode/tree/master/0648-replace-words) |
 | [0676-implement-magic-dictionary](https://github.com/PankajShejul/leetcode/tree/master/0676-implement-magic-dictionary) |
+| [0677-map-sum-pairs](https://github.com/PankajShejul/leetcode/tree/master/0677-map-sum-pairs) |
 | [1071-greatest-common-divisor-of-strings](https://github.com/PankajShejul/leetcode/tree/master/1071-greatest-common-divisor-of-strings) |
 | [1456-maximum-number-of-vowels-in-a-substring-of-given-length](https://github.com/PankajShejul/leetcode/tree/master/1456-maximum-number-of-vowels-in-a-substring-of-given-length) |
 | [1768-merge-strings-alternately](https://github.com/PankajShejul/leetcode/tree/master/1768-merge-strings-alternately) |
@@ -121,6 +122,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0560-subarray-sum-equals-k](https://github.com/PankajShejul/leetcode/tree/master/0560-subarray-sum-equals-k) |
 | [0648-replace-words](https://github.com/PankajShejul/leetcode/tree/master/0648-replace-words) |
 | [0676-implement-magic-dictionary](https://github.com/PankajShejul/leetcode/tree/master/0676-implement-magic-dictionary) |
+| [0677-map-sum-pairs](https://github.com/PankajShejul/leetcode/tree/master/0677-map-sum-pairs) |
 | [0706-design-hashmap](https://github.com/PankajShejul/leetcode/tree/master/0706-design-hashmap) |
 | [0997-find-the-town-judge](https://github.com/PankajShejul/leetcode/tree/master/0997-find-the-town-judge) |
 | [1207-unique-number-of-occurrences](https://github.com/PankajShejul/leetcode/tree/master/1207-unique-number-of-occurrences) |
@@ -297,6 +299,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0211-design-add-and-search-words-data-structure](https://github.com/PankajShejul/leetcode/tree/master/0211-design-add-and-search-words-data-structure) |
 | [0648-replace-words](https://github.com/PankajShejul/leetcode/tree/master/0648-replace-words) |
 | [0676-implement-magic-dictionary](https://github.com/PankajShejul/leetcode/tree/master/0676-implement-magic-dictionary) |
+| [0677-map-sum-pairs](https://github.com/PankajShejul/leetcode/tree/master/0677-map-sum-pairs) |
 ## Binary Search Tree
 |  |
 | ------- |
@@ -348,6 +351,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0211-design-add-and-search-words-data-structure](https://github.com/PankajShejul/leetcode/tree/master/0211-design-add-and-search-words-data-structure) |
 | [0303-range-sum-query-immutable](https://github.com/PankajShejul/leetcode/tree/master/0303-range-sum-query-immutable) |
 | [0676-implement-magic-dictionary](https://github.com/PankajShejul/leetcode/tree/master/0676-implement-magic-dictionary) |
+| [0677-map-sum-pairs](https://github.com/PankajShejul/leetcode/tree/master/0677-map-sum-pairs) |
 | [0706-design-hashmap](https://github.com/PankajShejul/leetcode/tree/master/0706-design-hashmap) |
 ## Hash Function
 |  |
