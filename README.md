@@ -187,6 +187,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0173-binary-search-tree-iterator](https://github.com/PankajShejul/leetcode/tree/master/0173-binary-search-tree-iterator) |
 | [0589-n-ary-tree-preorder-traversal](https://github.com/PankajShejul/leetcode/tree/master/0589-n-ary-tree-preorder-traversal) |
 | [0739-daily-temperatures](https://github.com/PankajShejul/leetcode/tree/master/0739-daily-temperatures) |
+| [0901-online-stock-span](https://github.com/PankajShejul/leetcode/tree/master/0901-online-stock-span) |
 ## Tree
 |  |
 | ------- |
@@ -360,6 +361,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0676-implement-magic-dictionary](https://github.com/PankajShejul/leetcode/tree/master/0676-implement-magic-dictionary) |
 | [0677-map-sum-pairs](https://github.com/PankajShejul/leetcode/tree/master/0677-map-sum-pairs) |
 | [0706-design-hashmap](https://github.com/PankajShejul/leetcode/tree/master/0706-design-hashmap) |
+| [0901-online-stock-span](https://github.com/PankajShejul/leetcode/tree/master/0901-online-stock-span) |
 ## Hash Function
 |  |
 | ------- |
@@ -411,4 +413,9 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0739-daily-temperatures](https://github.com/PankajShejul/leetcode/tree/master/0739-daily-temperatures) |
+| [0901-online-stock-span](https://github.com/PankajShejul/leetcode/tree/master/0901-online-stock-span) |
+## Data Stream
+|  |
+| ------- |
+| [0901-online-stock-span](https://github.com/PankajShejul/leetcode/tree/master/0901-online-stock-span) |
 <!---LeetCode Topics End-->
