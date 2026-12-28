@@ -86,6 +86,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1679-max-number-of-k-sum-pairs](https://github.com/PankajShejul/leetcode/tree/master/1679-max-number-of-k-sum-pairs) |
 | [1732-find-the-highest-altitude](https://github.com/PankajShejul/leetcode/tree/master/1732-find-the-highest-altitude) |
 | [2215-find-the-difference-of-two-arrays](https://github.com/PankajShejul/leetcode/tree/master/2215-find-the-difference-of-two-arrays) |
+| [2542-maximum-subsequence-score](https://github.com/PankajShejul/leetcode/tree/master/2542-maximum-subsequence-score) |
 | [3898-find-the-degree-of-each-vertex](https://github.com/PankajShejul/leetcode/tree/master/3898-find-the-degree-of-each-vertex) |
 ## Greedy
 |  |
@@ -95,6 +96,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0334-increasing-triplet-subsequence](https://github.com/PankajShejul/leetcode/tree/master/0334-increasing-triplet-subsequence) |
 | [0435-non-overlapping-intervals](https://github.com/PankajShejul/leetcode/tree/master/0435-non-overlapping-intervals) |
 | [0452-minimum-number-of-arrows-to-burst-balloons](https://github.com/PankajShejul/leetcode/tree/master/0452-minimum-number-of-arrows-to-burst-balloons) |
+| [2542-maximum-subsequence-score](https://github.com/PankajShejul/leetcode/tree/master/2542-maximum-subsequence-score) |
 ## Dynamic Programming
 |  |
 | ------- |
@@ -146,6 +148,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0452-minimum-number-of-arrows-to-burst-balloons](https://github.com/PankajShejul/leetcode/tree/master/0452-minimum-number-of-arrows-to-burst-balloons) |
 | [0692-top-k-frequent-words](https://github.com/PankajShejul/leetcode/tree/master/0692-top-k-frequent-words) |
 | [1679-max-number-of-k-sum-pairs](https://github.com/PankajShejul/leetcode/tree/master/1679-max-number-of-k-sum-pairs) |
+| [2542-maximum-subsequence-score](https://github.com/PankajShejul/leetcode/tree/master/2542-maximum-subsequence-score) |
 ## Sliding Window
 |  |
 | ------- |
@@ -395,6 +398,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0215-kth-largest-element-in-an-array](https://github.com/PankajShejul/leetcode/tree/master/0215-kth-largest-element-in-an-array) |
 | [0692-top-k-frequent-words](https://github.com/PankajShejul/leetcode/tree/master/0692-top-k-frequent-words) |
 | [2336-smallest-number-in-infinite-set](https://github.com/PankajShejul/leetcode/tree/master/2336-smallest-number-in-infinite-set) |
+| [2542-maximum-subsequence-score](https://github.com/PankajShejul/leetcode/tree/master/2542-maximum-subsequence-score) |
 ## Quickselect
 |  |
 | ------- |
