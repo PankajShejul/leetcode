@@ -378,6 +378,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0677-map-sum-pairs](https://github.com/PankajShejul/leetcode/tree/master/0677-map-sum-pairs) |
 | [0706-design-hashmap](https://github.com/PankajShejul/leetcode/tree/master/0706-design-hashmap) |
 | [0901-online-stock-span](https://github.com/PankajShejul/leetcode/tree/master/0901-online-stock-span) |
+| [0933-number-of-recent-calls](https://github.com/PankajShejul/leetcode/tree/master/0933-number-of-recent-calls) |
 | [2336-smallest-number-in-infinite-set](https://github.com/PankajShejul/leetcode/tree/master/2336-smallest-number-in-infinite-set) |
 ## Hash Function
 |  |
@@ -443,6 +444,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0901-online-stock-span](https://github.com/PankajShejul/leetcode/tree/master/0901-online-stock-span) |
+| [0933-number-of-recent-calls](https://github.com/PankajShejul/leetcode/tree/master/0933-number-of-recent-calls) |
 ## Ordered Set
 |  |
 | ------- |
@@ -451,4 +453,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [2390-removing-stars-from-a-string](https://github.com/PankajShejul/leetcode/tree/master/2390-removing-stars-from-a-string) |
+## Queue
+|  |
+| ------- |
+| [0933-number-of-recent-calls](https://github.com/PankajShejul/leetcode/tree/master/0933-number-of-recent-calls) |
 <!---LeetCode Topics End-->
