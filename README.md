@@ -241,6 +241,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0226-invert-binary-tree](https://github.com/PankajShejul/leetcode/tree/master/0226-invert-binary-tree) |
 | [0257-binary-tree-paths](https://github.com/PankajShejul/leetcode/tree/master/0257-binary-tree-paths) |
 | [0404-sum-of-left-leaves](https://github.com/PankajShejul/leetcode/tree/master/0404-sum-of-left-leaves) |
+| [0547-number-of-provinces](https://github.com/PankajShejul/leetcode/tree/master/0547-number-of-provinces) |
 | [0589-n-ary-tree-preorder-traversal](https://github.com/PankajShejul/leetcode/tree/master/0589-n-ary-tree-preorder-traversal) |
 | [0676-implement-magic-dictionary](https://github.com/PankajShejul/leetcode/tree/master/0676-implement-magic-dictionary) |
 | [0841-keys-and-rooms](https://github.com/PankajShejul/leetcode/tree/master/0841-keys-and-rooms) |
@@ -281,6 +282,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0226-invert-binary-tree](https://github.com/PankajShejul/leetcode/tree/master/0226-invert-binary-tree) |
 | [0322-coin-change](https://github.com/PankajShejul/leetcode/tree/master/0322-coin-change) |
 | [0404-sum-of-left-leaves](https://github.com/PankajShejul/leetcode/tree/master/0404-sum-of-left-leaves) |
+| [0547-number-of-provinces](https://github.com/PankajShejul/leetcode/tree/master/0547-number-of-provinces) |
 | [0841-keys-and-rooms](https://github.com/PankajShejul/leetcode/tree/master/0841-keys-and-rooms) |
 | [1161-maximum-level-sum-of-a-binary-tree](https://github.com/PankajShejul/leetcode/tree/master/1161-maximum-level-sum-of-a-binary-tree) |
 ## Memoization
@@ -356,6 +358,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0133-clone-graph](https://github.com/PankajShejul/leetcode/tree/master/0133-clone-graph) |
+| [0547-number-of-provinces](https://github.com/PankajShejul/leetcode/tree/master/0547-number-of-provinces) |
 | [0841-keys-and-rooms](https://github.com/PankajShejul/leetcode/tree/master/0841-keys-and-rooms) |
 | [0997-find-the-town-judge](https://github.com/PankajShejul/leetcode/tree/master/0997-find-the-town-judge) |
 | [1791-find-center-of-star-graph](https://github.com/PankajShejul/leetcode/tree/master/1791-find-center-of-star-graph) |
@@ -460,4 +463,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0933-number-of-recent-calls](https://github.com/PankajShejul/leetcode/tree/master/0933-number-of-recent-calls) |
+## Union-Find
+|  |
+| ------- |
+| [0547-number-of-provinces](https://github.com/PankajShejul/leetcode/tree/master/0547-number-of-provinces) |
 <!---LeetCode Topics End-->
